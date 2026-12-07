@@ -2,7 +2,7 @@
 
 A Java Swing-based Quiz Application featuring four question types, a countdown timer, and a 50:50 lifeline.
 
-## 👥 Team 2
+
 
 ## 📌 Features
 
