@@ -1,0 +1,16 @@
+# Compiled Java
+*.class
+*.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Results output file
+quiz_results*.txt
